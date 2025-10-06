@@ -1,0 +1,809 @@
+{
+  "summary": {
+    "total_samples": 100,
+    "avg_score": 0.997,
+    "avg_ratio": 0.5007779210295938
+  },
+  "results": [
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5879828326180258,
+      "sample_id": 0
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.35214446952595935,
+      "sample_id": 1
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4822222222222222,
+      "sample_id": 2
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5173267326732673,
+      "sample_id": 3
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6203904555314533,
+      "sample_id": 4
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5115384615384615,
+      "sample_id": 5
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4149797570850202,
+      "sample_id": 6
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.40162271805273836,
+      "sample_id": 7
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5201072386058981,
+      "sample_id": 8
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5419664268585132,
+      "sample_id": 9
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.49157303370786515,
+      "sample_id": 10
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5860113421550095,
+      "sample_id": 11
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.43457943925233644,
+      "sample_id": 12
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5521235521235521,
+      "sample_id": 13
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5590200445434298,
+      "sample_id": 14
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6744791666666666,
+      "sample_id": 15
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6445086705202312,
+      "sample_id": 16
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5585365853658537,
+      "sample_id": 17
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6590909090909091,
+      "sample_id": 18
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.3938053097345133,
+      "sample_id": 19
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4291497975708502,
+      "sample_id": 20
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.49295774647887325,
+      "sample_id": 21
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5600858369098712,
+      "sample_id": 22
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.30655957161981257,
+      "sample_id": 23
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4278169014084507,
+      "sample_id": 24
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.2839506172839506,
+      "sample_id": 25
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4988610478359909,
+      "sample_id": 26
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.44508670520231214,
+      "sample_id": 27
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.30994152046783624,
+      "sample_id": 28
+    },
+    {
+      "detector": "completeness_check",
+      "score": 0.7,
+      "explanation": "Note too long (107.4% of transcript)",
+      "flag": null,
+      "word_count_ratio": 1.0743243243243243,
+      "sample_id": 29
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6009280742459396,
+      "sample_id": 30
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4408352668213457,
+      "sample_id": 31
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5008431703204047,
+      "sample_id": 32
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.3517857142857143,
+      "sample_id": 33
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.45588235294117646,
+      "sample_id": 34
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.7021791767554479,
+      "sample_id": 35
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4723618090452261,
+      "sample_id": 36
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4397590361445783,
+      "sample_id": 37
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.37697516930022573,
+      "sample_id": 38
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5209205020920502,
+      "sample_id": 39
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.3561430793157076,
+      "sample_id": 40
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.43669724770642204,
+      "sample_id": 41
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5804749340369393,
+      "sample_id": 42
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6274038461538461,
+      "sample_id": 43
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.42293233082706766,
+      "sample_id": 44
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4827018121911038,
+      "sample_id": 45
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5543478260869565,
+      "sample_id": 46
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5060827250608273,
+      "sample_id": 47
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5563549160671463,
+      "sample_id": 48
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6695402298850575,
+      "sample_id": 49
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.3282937365010799,
+      "sample_id": 50
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4939467312348668,
+      "sample_id": 51
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6111111111111112,
+      "sample_id": 52
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5595463137996219,
+      "sample_id": 53
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.7062706270627063,
+      "sample_id": 54
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.40237691001697795,
+      "sample_id": 55
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.46786632390745503,
+      "sample_id": 56
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4572564612326044,
+      "sample_id": 57
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.37030075187969924,
+      "sample_id": 58
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.45145631067961167,
+      "sample_id": 59
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4158607350096712,
+      "sample_id": 60
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.429126213592233,
+      "sample_id": 61
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4366883116883117,
+      "sample_id": 62
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.3602251407129456,
+      "sample_id": 63
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.39723661485319517,
+      "sample_id": 64
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4363256784968685,
+      "sample_id": 65
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5386178861788617,
+      "sample_id": 66
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5609756097560976,
+      "sample_id": 67
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5126050420168067,
+      "sample_id": 68
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6619047619047619,
+      "sample_id": 69
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5576470588235294,
+      "sample_id": 70
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4749455337690632,
+      "sample_id": 71
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4613935969868173,
+      "sample_id": 72
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6266666666666667,
+      "sample_id": 73
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5815085158150851,
+      "sample_id": 74
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.412751677852349,
+      "sample_id": 75
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4211618257261411,
+      "sample_id": 76
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4806378132118451,
+      "sample_id": 77
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5586854460093896,
+      "sample_id": 78
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4380733944954128,
+      "sample_id": 79
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.33013435700575816,
+      "sample_id": 80
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.3701550387596899,
+      "sample_id": 81
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.8363095238095238,
+      "sample_id": 82
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4989293361884368,
+      "sample_id": 83
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.47706422018348627,
+      "sample_id": 84
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.46613545816733065,
+      "sample_id": 85
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5380228136882129,
+      "sample_id": 86
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5412026726057907,
+      "sample_id": 87
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4117647058823529,
+      "sample_id": 88
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6590330788804071,
+      "sample_id": 89
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.45866141732283466,
+      "sample_id": 90
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.6790123456790124,
+      "sample_id": 91
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.34236453201970446,
+      "sample_id": 92
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.24114285714285713,
+      "sample_id": 93
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5320910973084886,
+      "sample_id": 94
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.5610766045548654,
+      "sample_id": 95
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4704370179948586,
+      "sample_id": 96
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.7553191489361702,
+      "sample_id": 97
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.49,
+      "sample_id": 98
+    },
+    {
+      "detector": "completeness_check",
+      "score": 1.0,
+      "explanation": "Note length appears appropriate",
+      "flag": null,
+      "word_count_ratio": 0.4195804195804196,
+      "sample_id": 99
+    }
+  ]
+}

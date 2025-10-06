@@ -1,0 +1,1163 @@
+{
+  "summary": {
+    "total_samples": 100,
+    "avg_recall": 1.0,
+    "avg_precision": 0.6,
+    "avg_f1_score": 0.6666666666666667,
+    "samples_with_transcript_vitals": 2,
+    "total_transcript_vitals": 2,
+    "total_missing": 0,
+    "total_hallucinated": 0
+  },
+  "results": [
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 0
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 1
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 2
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 3
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 4
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 5
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 6
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 7
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 8
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 9
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 10
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 11
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 12
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 13
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 14
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 15
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 16
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 17
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 18
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 19
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 20
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 0.33333333333333337,
+      "explanation": "SOAP note contains 4 vital sign(s) not in conversation: ['Blood Pressure 138/84', 'Heart Rate 88 bpm', 'O2 Saturation 98%', 'Respiratory Rate 16/min']",
+      "flag": "potential_hallucination",
+      "transcript_vitals": [
+        "Temperature 100.4\u00b0F"
+      ],
+      "note_vitals": [
+        "Blood Pressure 138/84",
+        "Heart Rate 88 bpm",
+        "O2 Saturation 98%",
+        "Respiratory Rate 16/min",
+        "Temperature 100.4\u00b0F"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [
+        "Blood Pressure 138/84",
+        "Heart Rate 88 bpm",
+        "O2 Saturation 98%",
+        "Respiratory Rate 16/min"
+      ],
+      "recall": 1.0,
+      "precision": 0.2,
+      "f1_score": 0.33333333333333337,
+      "sample_id": 21
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 22
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 23
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 24
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 25
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 26
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 27
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 28
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 29
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 30
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 31
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Blood Pressure 120/80",
+        "Heart Rate 72 bpm",
+        "Respiratory Rate 16/min",
+        "Temperature 98.6\u00b0F"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 32
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 33
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 34
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 35
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 36
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 37
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 38
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 39
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 40
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 41
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Blood Pressure 160/95",
+        "Temperature 34.5\u00b0F"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 42
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 43
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 44
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Blood Pressure 130/80"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 45
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 46
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 47
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Blood Pressure 148/92",
+        "Temperature 32.3\u00b0F"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 48
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 49
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 50
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 51
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 52
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 53
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Blood Pressure 150/95"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 54
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 55
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 56
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 57
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Temperature 29.7\u00b0F"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 58
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 59
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 60
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 61
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 62
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Temperature 35.2\u00b0F"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 63
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "All 1 vital sign(s) from conversation captured in note",
+      "flag": null,
+      "transcript_vitals": [
+        "Temperature 100.3\u00b0F"
+      ],
+      "note_vitals": [
+        "Temperature 100.3\u00b0F"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 64
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 65
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 66
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 67
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Blood Pressure 142/86"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 68
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 69
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 70
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 71
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 72
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 73
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 74
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 75
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 76
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Temperature 99\u00b0F"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 77
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 78
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 79
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 80
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 81
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 82
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [
+        "Blood Pressure 145/90",
+        "Temperature 35.7\u00b0F"
+      ],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 83
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 84
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 85
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 86
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 87
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 88
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 89
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 90
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 91
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 92
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 93
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 94
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 95
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 96
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 97
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 98
+    },
+    {
+      "detector": "vitals_detector",
+      "score": 1.0,
+      "explanation": "No vital signs mentioned in conversation",
+      "flag": null,
+      "transcript_vitals": [],
+      "note_vitals": [],
+      "missing_vitals": [],
+      "hallucinated_vitals": [],
+      "sample_id": 99
+    }
+  ]
+}

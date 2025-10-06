@@ -1,0 +1,2723 @@
+{
+  "summary": {
+    "total_samples": 100,
+    "avg_recall": 0.6685455916632387,
+    "avg_precision": 0.7959819624819623,
+    "avg_f1_score": 0.6765032837490698,
+    "samples_with_entities": 100,
+    "total_transcript_entities": 403,
+    "total_missing": 196,
+    "total_hallucinated": 90
+  },
+  "results": [
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "osteoarthritis"
+      ],
+      "note_entities": [
+        "osteoarthritis"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 0
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 10 disease(s) from conversation: ['abdominal pain', 'bloating', 'constipation', 'diarrhea', 'fatigue', 'heartburn', 'loss of appetite', 'nausea', 'vomiting', 'weight loss']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "abdominal pain",
+        "bloating",
+        "constipation",
+        "diarrhea",
+        "fatigue",
+        "heartburn",
+        "loss of appetite",
+        "nausea",
+        "vomiting",
+        "weight loss"
+      ],
+      "note_entities": [
+        "chronic gerd",
+        "gastrointestinal issues",
+        "hypertension"
+      ],
+      "missing_entities": [
+        "abdominal pain",
+        "bloating",
+        "constipation",
+        "diarrhea",
+        "fatigue",
+        "heartburn",
+        "loss of appetite",
+        "nausea",
+        "vomiting",
+        "weight loss"
+      ],
+      "hallucinated_entities": [
+        "hypertension"
+      ],
+      "recall": 0.0,
+      "precision": 0.6666666666666666,
+      "f1_score": 0.0,
+      "sample_id": 1
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.25,
+      "explanation": "SOAP note missing 4 disease(s) from conversation: ['cough', 'diabetes', 'hearing loss', 'ringing in ears']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "cough",
+        "diabetes",
+        "ear infections",
+        "hearing loss",
+        "ringing in ears"
+      ],
+      "note_entities": [
+        "asthma",
+        "recurrent ear infections",
+        "upper respiratory infection"
+      ],
+      "missing_entities": [
+        "cough",
+        "diabetes",
+        "hearing loss",
+        "ringing in ears"
+      ],
+      "hallucinated_entities": [
+        "asthma",
+        "upper respiratory infection"
+      ],
+      "recall": 0.2,
+      "precision": 0.3333333333333333,
+      "f1_score": 0.25,
+      "sample_id": 2
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "degenerative changes in hip joint"
+      ],
+      "note_entities": [
+        "degenerative changes in the hip joint"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 3
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.5714285714285715,
+      "explanation": "SOAP note missing 3 disease(s) from conversation: ['fatigue', 'headaches', 'muscle tension']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "anxiety",
+        "depression",
+        "fatigue",
+        "headaches",
+        "muscle tension"
+      ],
+      "note_entities": [
+        "anxiety",
+        "major depressive disorder"
+      ],
+      "missing_entities": [
+        "fatigue",
+        "headaches",
+        "muscle tension"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.4,
+      "precision": 1.0,
+      "f1_score": 0.5714285714285715,
+      "sample_id": 4
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['panic attacks']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "anxiety",
+        "depression",
+        "panic attacks"
+      ],
+      "note_entities": [
+        "anxiety disorder",
+        "major depressive disorder"
+      ],
+      "missing_entities": [
+        "panic attacks"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.6666666666666666,
+      "precision": 1.0,
+      "f1_score": 0.8,
+      "sample_id": 5
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666665,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['fatigue', 'muscle cramps']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "colorectal cancer",
+        "fatigue",
+        "hypertension",
+        "hypothyroidism",
+        "muscle cramps"
+      ],
+      "note_entities": [
+        "colorectal cancer",
+        "hypertension",
+        "hypothyroidism",
+        "type 2 diabetes"
+      ],
+      "missing_entities": [
+        "fatigue",
+        "muscle cramps"
+      ],
+      "hallucinated_entities": [
+        "type 2 diabetes"
+      ],
+      "recall": 0.6,
+      "precision": 0.75,
+      "f1_score": 0.6666666666666665,
+      "sample_id": 6
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['bronchitis', 'congestion']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "bronchitis",
+        "chest tightness",
+        "congestion",
+        "cough",
+        "shortness of breath",
+        "wheezing"
+      ],
+      "note_entities": [
+        "cough",
+        "nasal congestion",
+        "pressure in head",
+        "respiratory symptoms",
+        "shortness of breath",
+        "tightness in chest",
+        "wheezing"
+      ],
+      "missing_entities": [
+        "bronchitis",
+        "congestion"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.6666666666666666,
+      "precision": 1.0,
+      "f1_score": 0.8,
+      "sample_id": 7
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "ankle pain",
+        "swelling"
+      ],
+      "note_entities": [
+        "right ankle discomfort",
+        "swelling in right ankle"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 8
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "diabetes"
+      ],
+      "note_entities": [
+        "blurry vision",
+        "fatigue",
+        "neuropathy",
+        "polydipsia",
+        "polyuria",
+        "uncontrolled diabetes"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 9
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.25,
+      "explanation": "SOAP note missing 6 disease(s) from conversation: ['abdominal pain', 'difficulty swallowing', 'fatigue', 'nausea', 'regurgitation', 'weight loss']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "abdominal pain",
+        "difficulty swallowing",
+        "fatigue",
+        "heartburn",
+        "nausea",
+        "regurgitation",
+        "weight loss"
+      ],
+      "note_entities": [
+        "gerd"
+      ],
+      "missing_entities": [
+        "abdominal pain",
+        "difficulty swallowing",
+        "fatigue",
+        "nausea",
+        "regurgitation",
+        "weight loss"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.14285714285714285,
+      "precision": 1.0,
+      "f1_score": 0.25,
+      "sample_id": 10
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.5714285714285715,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['sleep disorders']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "insomnia",
+        "obstructive sleep apnea",
+        "sleep disorders"
+      ],
+      "note_entities": [
+        "hypertension",
+        "insomnia",
+        "obstructive sleep apnea",
+        "type 2 diabetes"
+      ],
+      "missing_entities": [
+        "sleep disorders"
+      ],
+      "hallucinated_entities": [
+        "hypertension",
+        "type 2 diabetes"
+      ],
+      "recall": 0.6666666666666666,
+      "precision": 0.5,
+      "f1_score": 0.5714285714285715,
+      "sample_id": 11
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.33333333333333337,
+      "explanation": "SOAP note missing 4 disease(s) from conversation: ['cough', 'dizziness', 'fatigue', 'nasal congestion']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "allergies",
+        "cough",
+        "dizziness",
+        "fatigue",
+        "nasal congestion"
+      ],
+      "note_entities": [
+        "allergic rhinitis"
+      ],
+      "missing_entities": [
+        "cough",
+        "dizziness",
+        "fatigue",
+        "nasal congestion"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.2,
+      "precision": 1.0,
+      "f1_score": 0.33333333333333337,
+      "sample_id": 12
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.4444444444444445,
+      "explanation": "SOAP note contains 5 disease(s) not in conversation: ['chronic headaches', 'cluster headaches', 'migraines', 'secondary headaches', 'tension headaches']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "anemia",
+        "headaches",
+        "thyroid disorder"
+      ],
+      "note_entities": [
+        "anemia",
+        "chronic headaches",
+        "cluster headaches",
+        "migraines",
+        "secondary headaches",
+        "tension headaches",
+        "thyroid disorder"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "chronic headaches",
+        "cluster headaches",
+        "migraines",
+        "secondary headaches",
+        "tension headaches"
+      ],
+      "recall": 1.0,
+      "precision": 0.2857142857142857,
+      "f1_score": 0.4444444444444445,
+      "sample_id": 13
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 13 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "abdominal pain",
+        "bloating",
+        "blood in stool",
+        "constipation",
+        "diarrhea",
+        "fever",
+        "gas",
+        "gerd",
+        "inflammatory bowel disease",
+        "irritable bowel syndrome",
+        "nausea",
+        "vomiting",
+        "weight loss"
+      ],
+      "note_entities": [
+        "abdominal pain",
+        "bloating",
+        "blood in stool",
+        "change in stool consistency",
+        "constipation",
+        "diarrhea",
+        "gas",
+        "gastrointestinal issue",
+        "gerd",
+        "ibd",
+        "ibs",
+        "irregular bowel movements",
+        "low-grade fever",
+        "nausea",
+        "vomiting",
+        "weight loss"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 14
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "hashimoto's thyroiditis"
+      ],
+      "note_entities": [
+        "hashimoto's thyroiditis",
+        "hypothyroidism"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 15
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "allergies"
+      ],
+      "note_entities": [
+        "respiratory allergies"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 16
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 3 disease(s) from conversation: ['cognitive impairment', 'fatigue', 'joint pain']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "cognitive impairment",
+        "diabetes",
+        "fatigue",
+        "hypertension",
+        "joint pain",
+        "osteoarthritis"
+      ],
+      "note_entities": [
+        "diabetes mellitus type 2",
+        "hypertension",
+        "osteoarthritis"
+      ],
+      "missing_entities": [
+        "cognitive impairment",
+        "fatigue",
+        "joint pain"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 17
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['eczema']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "eczema",
+        "psoriasis"
+      ],
+      "note_entities": [
+        "psoriasis"
+      ],
+      "missing_entities": [
+        "eczema"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 18
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "psoriasis"
+      ],
+      "note_entities": [
+        "dry skin",
+        "irritation",
+        "psoriasis"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 19
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "osteoarthritis",
+        "sprain"
+      ],
+      "note_entities": [
+        "left ankle sprain",
+        "right knee osteoarthritis"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 20
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "ear infection"
+      ],
+      "note_entities": [
+        "ear infection"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 21
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 3 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "diabetes",
+        "high cholesterol",
+        "nephrotic syndrome"
+      ],
+      "note_entities": [
+        "diabetes",
+        "high cholesterol",
+        "nephrotic syndrome"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 22
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.21818181818181817,
+      "explanation": "SOAP note missing 14 disease(s) from conversation: ['ammonia-smelling urine', 'chest pain', 'constipation', 'dark urine', 'dizziness', 'dry skin', 'insomnia', 'joint pain', 'lightheadedness', 'muscle weakness', 'shortness of breath', 'swelling', 'urination issues', 'weight gain']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "ammonia-smelling urine",
+        "chest pain",
+        "constipation",
+        "dark urine",
+        "depression",
+        "dizziness",
+        "dry skin",
+        "fatigue",
+        "hypertension",
+        "insomnia",
+        "joint pain",
+        "lightheadedness",
+        "muscle weakness",
+        "shortness of breath",
+        "swelling",
+        "urination issues",
+        "weight gain"
+      ],
+      "note_entities": [
+        "fatigue",
+        "gastrointestinal issues",
+        "hypertension",
+        "musculoskeletal pain",
+        "skin changes",
+        "sleep disturbances",
+        "urinary changes"
+      ],
+      "missing_entities": [
+        "ammonia-smelling urine",
+        "chest pain",
+        "constipation",
+        "dark urine",
+        "dizziness",
+        "dry skin",
+        "insomnia",
+        "joint pain",
+        "lightheadedness",
+        "muscle weakness",
+        "shortness of breath",
+        "swelling",
+        "urination issues",
+        "weight gain"
+      ],
+      "hallucinated_entities": [
+        "gastrointestinal issues",
+        "musculoskeletal pain",
+        "skin changes",
+        "sleep disturbances",
+        "urinary changes"
+      ],
+      "recall": 0.17647058823529413,
+      "precision": 0.2857142857142857,
+      "f1_score": 0.21818181818181817,
+      "sample_id": 23
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.4444444444444445,
+      "explanation": "SOAP note missing 5 disease(s) from conversation: ['allergies', 'headaches', 'nasal congestion', 'shortness of breath', 'sinus pressure']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "allergies",
+        "asthma",
+        "headaches",
+        "nasal congestion",
+        "respiratory allergies",
+        "shortness of breath",
+        "sinus pressure"
+      ],
+      "note_entities": [
+        "asthma",
+        "respiratory allergies"
+      ],
+      "missing_entities": [
+        "allergies",
+        "headaches",
+        "nasal congestion",
+        "shortness of breath",
+        "sinus pressure"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.2857142857142857,
+      "precision": 1.0,
+      "f1_score": 0.4444444444444445,
+      "sample_id": 24
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.888888888888889,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['low testosterone']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "depression",
+        "hypogonadism",
+        "low testosterone",
+        "obesity",
+        "sleep apnea"
+      ],
+      "note_entities": [
+        "depression",
+        "hypogonadism",
+        "obesity",
+        "sleep apnea"
+      ],
+      "missing_entities": [
+        "low testosterone"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.8,
+      "precision": 1.0,
+      "f1_score": 0.888888888888889,
+      "sample_id": 25
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "asthma",
+        "hypothyroidism"
+      ],
+      "note_entities": [
+        "asthma",
+        "hypothyroidism"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 26
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666665,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['hearing difficulties']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "diabetes",
+        "earwax impaction",
+        "hearing difficulties",
+        "hypertension"
+      ],
+      "note_entities": [
+        "diabetes",
+        "ear discomfort",
+        "hearing loss",
+        "hypertension",
+        "impacted earwax"
+      ],
+      "missing_entities": [
+        "hearing difficulties"
+      ],
+      "hallucinated_entities": [
+        "ear discomfort",
+        "hearing loss"
+      ],
+      "recall": 0.75,
+      "precision": 0.6,
+      "f1_score": 0.6666666666666665,
+      "sample_id": 27
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.12121212121212122,
+      "explanation": "SOAP note missing 13 disease(s) from conversation: ['constipation', 'dizziness', 'heart problems', 'increased appetite', 'joint pain', 'lightheadedness', 'lower back pain', 'shortness of breath', 'stress', 'urinary frequency', 'urinary incontinence', 'urinary urgency', 'weight loss']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "anxiety",
+        "constipation",
+        "dizziness",
+        "heart problems",
+        "increased appetite",
+        "joint pain",
+        "lightheadedness",
+        "lower back pain",
+        "shortness of breath",
+        "stress",
+        "urinary frequency",
+        "urinary incontinence",
+        "urinary urgency",
+        "weight loss"
+      ],
+      "note_entities": [
+        "anxiety-related symptoms",
+        "cardiac issues",
+        "electrolyte abnormalities",
+        "kidney dysfunction",
+        "thyroid dysfunction"
+      ],
+      "missing_entities": [
+        "constipation",
+        "dizziness",
+        "heart problems",
+        "increased appetite",
+        "joint pain",
+        "lightheadedness",
+        "lower back pain",
+        "shortness of breath",
+        "stress",
+        "urinary frequency",
+        "urinary incontinence",
+        "urinary urgency",
+        "weight loss"
+      ],
+      "hallucinated_entities": [
+        "electrolyte abnormalities",
+        "kidney dysfunction",
+        "thyroid dysfunction"
+      ],
+      "recall": 0.07142857142857142,
+      "precision": 0.4,
+      "f1_score": 0.12121212121212122,
+      "sample_id": 28
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.28571428571428575,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['elbow pain']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "ankle injury",
+        "elbow pain"
+      ],
+      "note_entities": [
+        "ankle sprain",
+        "ankle strain",
+        "chronic right elbow pain",
+        "left ankle injury",
+        "musculoskeletal pain"
+      ],
+      "missing_entities": [
+        "elbow pain"
+      ],
+      "hallucinated_entities": [
+        "ankle strain",
+        "chronic right elbow pain",
+        "left ankle injury",
+        "musculoskeletal pain"
+      ],
+      "recall": 0.5,
+      "precision": 0.2,
+      "f1_score": 0.28571428571428575,
+      "sample_id": 29
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note contains 1 disease(s) not in conversation: ['sinusitis']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "internal derangement",
+        "joint pain"
+      ],
+      "note_entities": [
+        "chronic joint pain",
+        "internal derangement",
+        "sinusitis"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "sinusitis"
+      ],
+      "recall": 1.0,
+      "precision": 0.6666666666666666,
+      "f1_score": 0.8,
+      "sample_id": 30
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['infections', 'influenza']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "asthma",
+        "hypertension",
+        "infections",
+        "influenza"
+      ],
+      "note_entities": [
+        "asthma",
+        "flu",
+        "hypertension"
+      ],
+      "missing_entities": [
+        "infections",
+        "influenza"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 31
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "anxiety",
+        "depression"
+      ],
+      "note_entities": [
+        "anxiety",
+        "depression"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 32
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.36363636363636365,
+      "explanation": "SOAP note missing 3 disease(s) from conversation: ['difficulty sleeping', 'ear infection', 'high cholesterol']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "diabetes",
+        "difficulty sleeping",
+        "ear infection",
+        "high cholesterol",
+        "hypertension",
+        "irritability"
+      ],
+      "note_entities": [
+        "bilateral ear infection",
+        "dyslipidemia",
+        "hypertension",
+        "irritability",
+        "lipid levels",
+        "sleep disturbances",
+        "type 2 diabetes"
+      ],
+      "missing_entities": [
+        "difficulty sleeping",
+        "ear infection",
+        "high cholesterol"
+      ],
+      "hallucinated_entities": [
+        "bilateral ear infection",
+        "dyslipidemia",
+        "lipid levels",
+        "sleep disturbances",
+        "type 2 diabetes"
+      ],
+      "recall": 0.5,
+      "precision": 0.2857142857142857,
+      "f1_score": 0.36363636363636365,
+      "sample_id": 33
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.923076923076923,
+      "explanation": "SOAP note contains 1 disease(s) not in conversation: ['racing heart']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "anemia",
+        "cardiac issues",
+        "dizziness",
+        "fatigue",
+        "shortness of breath",
+        "thyroid dysfunction"
+      ],
+      "note_entities": [
+        "anemia",
+        "cardiac issues",
+        "dizziness",
+        "fatigue",
+        "racing heart",
+        "shortness of breath",
+        "thyroid dysfunction"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "racing heart"
+      ],
+      "recall": 1.0,
+      "precision": 0.8571428571428571,
+      "f1_score": 0.923076923076923,
+      "sample_id": 34
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "asthma",
+        "hypertension"
+      ],
+      "note_entities": [
+        "asthma",
+        "stage 1 hypertension"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 35
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "anxiety",
+        "depression"
+      ],
+      "note_entities": [
+        "anxiety",
+        "depression"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 36
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 5 disease(s) from conversation: ['chest pain', 'dizziness', 'fatigue', 'urination difficulties', 'weakness']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "chest pain",
+        "dizziness",
+        "fatigue",
+        "urination difficulties",
+        "weakness"
+      ],
+      "note_entities": [
+        "benign prostatic hyperplasia",
+        "cardiac issues",
+        "diabetes",
+        "hypertension",
+        "urinary retention"
+      ],
+      "missing_entities": [
+        "chest pain",
+        "dizziness",
+        "fatigue",
+        "urination difficulties",
+        "weakness"
+      ],
+      "hallucinated_entities": [
+        "benign prostatic hyperplasia",
+        "cardiac issues",
+        "diabetes",
+        "hypertension"
+      ],
+      "recall": 0.0,
+      "precision": 0.2,
+      "f1_score": 0.0,
+      "sample_id": 37
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['diabetes']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "diabetes",
+        "urinary tract infection (uti)"
+      ],
+      "note_entities": [
+        "urinary tract infection (uti)"
+      ],
+      "missing_entities": [
+        "diabetes"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 38
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "nerve compression"
+      ],
+      "note_entities": [
+        "nerve compression"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 39
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.30769230769230765,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['vaginal discharge', 'vaginal dryness']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "hypertension",
+        "sexual health concerns",
+        "vaginal discharge",
+        "vaginal dryness"
+      ],
+      "note_entities": [
+        "chest pressure",
+        "decreased appetite",
+        "dizziness",
+        "fatigue",
+        "hypertension",
+        "leg swelling",
+        "sexual health concerns",
+        "shortness of breath",
+        "sleep disturbances"
+      ],
+      "missing_entities": [
+        "vaginal discharge",
+        "vaginal dryness"
+      ],
+      "hallucinated_entities": [
+        "chest pressure",
+        "decreased appetite",
+        "dizziness",
+        "fatigue",
+        "leg swelling",
+        "shortness of breath",
+        "sleep disturbances"
+      ],
+      "recall": 0.5,
+      "precision": 0.2222222222222222,
+      "f1_score": 0.30769230769230765,
+      "sample_id": 40
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "hypertension",
+        "respiratory allergies"
+      ],
+      "note_entities": [
+        "hypertension",
+        "respiratory allergies"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 41
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.2105263157894737,
+      "explanation": "SOAP note missing 10 disease(s) from conversation: ['bloating', 'cloudy urine', 'discomfort after eating', 'fatigue', 'frequent bowel movements', 'headaches', 'nausea', 'shortness of breath', 'swelling of feet', 'trouble urinating']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "bloating",
+        "cloudy urine",
+        "discomfort after eating",
+        "fatigue",
+        "frequent bowel movements",
+        "headaches",
+        "high blood pressure",
+        "high cholesterol",
+        "nausea",
+        "shortness of breath",
+        "swelling of feet",
+        "trouble urinating"
+      ],
+      "note_entities": [
+        "cardiovascular disease",
+        "fatty liver",
+        "hyperlipidemia",
+        "hypertension",
+        "metabolic complications",
+        "obesity",
+        "type 2 diabetes"
+      ],
+      "missing_entities": [
+        "bloating",
+        "cloudy urine",
+        "discomfort after eating",
+        "fatigue",
+        "frequent bowel movements",
+        "headaches",
+        "nausea",
+        "shortness of breath",
+        "swelling of feet",
+        "trouble urinating"
+      ],
+      "hallucinated_entities": [
+        "cardiovascular disease",
+        "fatty liver",
+        "metabolic complications",
+        "obesity",
+        "type 2 diabetes"
+      ],
+      "recall": 0.16666666666666666,
+      "precision": 0.2857142857142857,
+      "f1_score": 0.2105263157894737,
+      "sample_id": 42
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.923076923076923,
+      "explanation": "SOAP note contains 1 disease(s) not in conversation: ['vomiting']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "abdominal pain",
+        "bloating",
+        "diarrhea",
+        "irritable bowel syndrome (ibs)",
+        "nausea"
+      ],
+      "note_entities": [
+        "abdominal pain",
+        "acute exacerbation of chronic abdominal pain",
+        "bloating",
+        "diarrhea",
+        "irritable bowel syndrome",
+        "nausea",
+        "vomiting"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "vomiting"
+      ],
+      "recall": 1.0,
+      "precision": 0.8571428571428571,
+      "f1_score": 0.923076923076923,
+      "sample_id": 43
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.2666666666666667,
+      "explanation": "SOAP note missing 11 disease(s) from conversation: ['abdominal discomfort', 'bloating', 'constipation', 'gas', 'heartburn', 'irregular bowel movements', 'nausea', 'regurgitation', 'tender abdomen', 'unintentional weight loss', 'vomiting']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "abdominal discomfort",
+        "bloating",
+        "constipation",
+        "gas",
+        "gerd",
+        "heartburn",
+        "ibs",
+        "irregular bowel movements",
+        "nausea",
+        "regurgitation",
+        "tender abdomen",
+        "unintentional weight loss",
+        "vomiting"
+      ],
+      "note_entities": [
+        "gerd",
+        "ibs"
+      ],
+      "missing_entities": [
+        "abdominal discomfort",
+        "bloating",
+        "constipation",
+        "gas",
+        "heartburn",
+        "irregular bowel movements",
+        "nausea",
+        "regurgitation",
+        "tender abdomen",
+        "unintentional weight loss",
+        "vomiting"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.15384615384615385,
+      "precision": 1.0,
+      "f1_score": 0.2666666666666667,
+      "sample_id": 44
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 3 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "fatigue",
+        "hypertension",
+        "shortness of breath"
+      ],
+      "note_entities": [
+        "fatigue",
+        "hypertension",
+        "shortness of breath"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 45
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.25,
+      "explanation": "SOAP note missing 4 disease(s) from conversation: ['heart dysfunction', 'hyperlipidemia', 'hypertension', 'kidney dysfunction']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "heart dysfunction",
+        "hyperlipidemia",
+        "hypertension",
+        "kidney dysfunction",
+        "thyroid dysfunction"
+      ],
+      "note_entities": [
+        "electrolyte imbalance",
+        "heart failure",
+        "thyroid dysfunction"
+      ],
+      "missing_entities": [
+        "heart dysfunction",
+        "hyperlipidemia",
+        "hypertension",
+        "kidney dysfunction"
+      ],
+      "hallucinated_entities": [
+        "electrolyte imbalance",
+        "heart failure"
+      ],
+      "recall": 0.2,
+      "precision": 0.3333333333333333,
+      "f1_score": 0.25,
+      "sample_id": 46
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.5454545454545454,
+      "explanation": "SOAP note missing 3 disease(s) from conversation: ['ankle pain', 'knee pain', 'ligament damage']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "ankle pain",
+        "fracture",
+        "knee pain",
+        "ligament damage",
+        "sprain",
+        "strain"
+      ],
+      "note_entities": [
+        "acute injury",
+        "fracture",
+        "ligament injury",
+        "sprain",
+        "strain"
+      ],
+      "missing_entities": [
+        "ankle pain",
+        "knee pain",
+        "ligament damage"
+      ],
+      "hallucinated_entities": [
+        "acute injury",
+        "ligament injury"
+      ],
+      "recall": 0.5,
+      "precision": 0.6,
+      "f1_score": 0.5454545454545454,
+      "sample_id": 47
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "diabetes",
+        "hypertension"
+      ],
+      "note_entities": [
+        "hypertension",
+        "obesity",
+        "type 2 diabetes"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 48
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note contains 1 disease(s) not in conversation: ['joint-related conditions']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "arthritis"
+      ],
+      "note_entities": [
+        "inflammatory arthritis",
+        "joint-related conditions",
+        "osteoarthritis"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "joint-related conditions"
+      ],
+      "recall": 1.0,
+      "precision": 0.6666666666666666,
+      "f1_score": 0.8,
+      "sample_id": 49
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 3 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "diabetes",
+        "hypertension",
+        "uti"
+      ],
+      "note_entities": [
+        "diabetes",
+        "hypertension",
+        "urinary tract infection (uti)"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 50
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.5,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['headaches', 'nausea']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "headaches",
+        "migraines",
+        "nausea"
+      ],
+      "note_entities": [
+        "migraines"
+      ],
+      "missing_entities": [
+        "headaches",
+        "nausea"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.3333333333333333,
+      "precision": 1.0,
+      "f1_score": 0.5,
+      "sample_id": 51
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "sleep apnea"
+      ],
+      "note_entities": [
+        "sleep apnea"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 52
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note contains 1 disease(s) not in conversation: ['sleep disturbances']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "constipation",
+        "lower back pain"
+      ],
+      "note_entities": [
+        "chronic lower back pain",
+        "constipation",
+        "sleep disturbances"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "sleep disturbances"
+      ],
+      "recall": 1.0,
+      "precision": 0.6666666666666666,
+      "f1_score": 0.8,
+      "sample_id": 53
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['allergies']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "allergies",
+        "hypertension",
+        "sinusitis"
+      ],
+      "note_entities": [
+        "hypertension",
+        "sinusitis"
+      ],
+      "missing_entities": [
+        "allergies"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.6666666666666666,
+      "precision": 1.0,
+      "f1_score": 0.8,
+      "sample_id": 54
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.16666666666666669,
+      "explanation": "SOAP note missing 10 disease(s) from conversation: ['allergies', 'chest pain', 'chest tightness', 'cough', 'coughing up mucus', 'fatigue', 'headaches', 'postnasal drip', 'sinus pressure', 'wheezing']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "allergies",
+        "chest pain",
+        "chest tightness",
+        "cough",
+        "coughing up mucus",
+        "fatigue",
+        "headaches",
+        "postnasal drip",
+        "shortness of breath",
+        "sinus pressure",
+        "wheezing"
+      ],
+      "note_entities": [
+        "asthma exacerbation",
+        "respiratory allergies"
+      ],
+      "missing_entities": [
+        "allergies",
+        "chest pain",
+        "chest tightness",
+        "cough",
+        "coughing up mucus",
+        "fatigue",
+        "headaches",
+        "postnasal drip",
+        "sinus pressure",
+        "wheezing"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.09090909090909091,
+      "precision": 1.0,
+      "f1_score": 0.16666666666666669,
+      "sample_id": 55
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.5,
+      "explanation": "SOAP note contains 2 disease(s) not in conversation: ['hypertension', 'type 2 diabetes']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "urinary tract infection"
+      ],
+      "note_entities": [
+        "hypertension",
+        "type 2 diabetes",
+        "urinary tract infection"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "hypertension",
+        "type 2 diabetes"
+      ],
+      "recall": 1.0,
+      "precision": 0.3333333333333333,
+      "f1_score": 0.5,
+      "sample_id": 56
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8000000000000002,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['stiffness']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "headaches",
+        "joint pain",
+        "seasonal allergies",
+        "stiffness",
+        "swelling"
+      ],
+      "note_entities": [
+        "headaches",
+        "joint pain",
+        "osteoarthritis",
+        "seasonal allergies",
+        "swelling"
+      ],
+      "missing_entities": [
+        "stiffness"
+      ],
+      "hallucinated_entities": [
+        "osteoarthritis"
+      ],
+      "recall": 0.8,
+      "precision": 0.8,
+      "f1_score": 0.8000000000000002,
+      "sample_id": 57
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.4,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['pneumonia']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "pneumonia",
+        "shortness of breath"
+      ],
+      "note_entities": [
+        "fatigue",
+        "overweight status",
+        "shortness of breath"
+      ],
+      "missing_entities": [
+        "pneumonia"
+      ],
+      "hallucinated_entities": [
+        "fatigue",
+        "overweight status"
+      ],
+      "recall": 0.5,
+      "precision": 0.3333333333333333,
+      "f1_score": 0.4,
+      "sample_id": 58
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.4,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['persistent cough', 'stress-related exacerbations']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "asthma",
+        "persistent cough",
+        "stress-related exacerbations"
+      ],
+      "note_entities": [
+        "asthma",
+        "cough",
+        "lung inflammation",
+        "respiratory condition"
+      ],
+      "missing_entities": [
+        "persistent cough",
+        "stress-related exacerbations"
+      ],
+      "hallucinated_entities": [
+        "lung inflammation",
+        "respiratory condition"
+      ],
+      "recall": 0.3333333333333333,
+      "precision": 0.5,
+      "f1_score": 0.4,
+      "sample_id": 59
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "cold",
+        "viral upper respiratory tract infection"
+      ],
+      "note_entities": [
+        "common cold",
+        "viral upper respiratory tract infection"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 60
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 9 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "abdominal pain",
+        "acid reflux",
+        "bloating",
+        "diarrhea",
+        "difficulty swallowing",
+        "gerd",
+        "ibs",
+        "irregular bowel movements",
+        "nausea"
+      ],
+      "note_entities": [
+        "abdominal pain",
+        "bloating",
+        "diarrhea",
+        "difficulty swallowing",
+        "exacerbation of underlying conditions",
+        "gerd",
+        "ibs",
+        "nausea",
+        "potential infection"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 61
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.2857142857142857,
+      "explanation": "SOAP note missing 5 disease(s) from conversation: ['blurry vision', 'difficulty sleeping', 'fatigue', 'irritability', 'sensitivity to light']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "blurry vision",
+        "chronic headaches",
+        "difficulty sleeping",
+        "fatigue",
+        "irritability",
+        "sensitivity to light"
+      ],
+      "note_entities": [
+        "chronic headaches"
+      ],
+      "missing_entities": [
+        "blurry vision",
+        "difficulty sleeping",
+        "fatigue",
+        "irritability",
+        "sensitivity to light"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.16666666666666666,
+      "precision": 1.0,
+      "f1_score": 0.2857142857142857,
+      "sample_id": 62
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.16666666666666666,
+      "explanation": "SOAP note missing 8 disease(s) from conversation: ['abdominal discomfort', 'diabetes', 'fatigue', 'heart disease', 'high blood pressure', 'nausea', 'polycystic ovary syndrome', 'thyroid issues']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "abdominal discomfort",
+        "diabetes",
+        "fatigue",
+        "heart disease",
+        "high blood pressure",
+        "nausea",
+        "obesity",
+        "polycystic ovary syndrome",
+        "thyroid issues"
+      ],
+      "note_entities": [
+        "chronic obesity",
+        "elevated cholesterol levels",
+        "nutritional deficiency"
+      ],
+      "missing_entities": [
+        "abdominal discomfort",
+        "diabetes",
+        "fatigue",
+        "heart disease",
+        "high blood pressure",
+        "nausea",
+        "polycystic ovary syndrome",
+        "thyroid issues"
+      ],
+      "hallucinated_entities": [
+        "elevated cholesterol levels",
+        "nutritional deficiency"
+      ],
+      "recall": 0.1111111111111111,
+      "precision": 0.3333333333333333,
+      "f1_score": 0.16666666666666666,
+      "sample_id": 63
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 4 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "bronchitis",
+        "diabetes",
+        "pneumonia",
+        "respiratory infection"
+      ],
+      "note_entities": [
+        "bronchitis",
+        "diabetes",
+        "pneumonia",
+        "respiratory infection"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 64
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 5 disease(s) from conversation: ['depression', 'fatigue', 'headaches', 'nasal congestion', 'sleep issues']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "depression",
+        "fatigue",
+        "headaches",
+        "nasal congestion",
+        "sleep issues"
+      ],
+      "note_entities": [
+        "sleep apnea"
+      ],
+      "missing_entities": [
+        "depression",
+        "fatigue",
+        "headaches",
+        "nasal congestion",
+        "sleep issues"
+      ],
+      "hallucinated_entities": [
+        "sleep apnea"
+      ],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 65
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.4444444444444445,
+      "explanation": "SOAP note missing 3 disease(s) from conversation: ['headaches', 'stomach problems', 'suicidal thoughts']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "anxiety",
+        "depression",
+        "headaches",
+        "stomach problems",
+        "suicidal thoughts"
+      ],
+      "note_entities": [
+        "anxiety",
+        "depression",
+        "self-harm",
+        "suicide"
+      ],
+      "missing_entities": [
+        "headaches",
+        "stomach problems",
+        "suicidal thoughts"
+      ],
+      "hallucinated_entities": [
+        "self-harm",
+        "suicide"
+      ],
+      "recall": 0.4,
+      "precision": 0.5,
+      "f1_score": 0.4444444444444445,
+      "sample_id": 66
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note contains 1 disease(s) not in conversation: ['hypothyroidism']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "hypertension",
+        "osteoarthritis"
+      ],
+      "note_entities": [
+        "hypertension",
+        "hypothyroidism",
+        "osteoarthritis"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "hypothyroidism"
+      ],
+      "recall": 1.0,
+      "precision": 0.6666666666666666,
+      "f1_score": 0.8,
+      "sample_id": 67
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note contains 2 disease(s) not in conversation: ['hypertension', 'overweight status']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "asthma",
+        "diabetes"
+      ],
+      "note_entities": [
+        "asthma",
+        "diabetes",
+        "hypertension",
+        "overweight status"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "hypertension",
+        "overweight status"
+      ],
+      "recall": 1.0,
+      "precision": 0.5,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 68
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note contains 1 disease(s) not in conversation: ['hypertension']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "asthma"
+      ],
+      "note_entities": [
+        "asthma",
+        "hypertension"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "hypertension"
+      ],
+      "recall": 1.0,
+      "precision": 0.5,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 69
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 3 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "diabetes",
+        "hyperlipidemia",
+        "hypertension"
+      ],
+      "note_entities": [
+        "diabetes",
+        "hyperlipidemia",
+        "hypertension"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 70
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.5,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['nausea', 'sensitivity to light']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "headaches",
+        "nausea",
+        "sensitivity to light"
+      ],
+      "note_entities": [
+        "headaches"
+      ],
+      "missing_entities": [
+        "nausea",
+        "sensitivity to light"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.3333333333333333,
+      "precision": 1.0,
+      "f1_score": 0.5,
+      "sample_id": 71
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['erectile dysfunction']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "diabetes",
+        "erectile dysfunction",
+        "hypertension"
+      ],
+      "note_entities": [
+        "hypertension",
+        "sexual health concerns",
+        "type 2 diabetes"
+      ],
+      "missing_entities": [
+        "erectile dysfunction"
+      ],
+      "hallucinated_entities": [
+        "sexual health concerns"
+      ],
+      "recall": 0.6666666666666666,
+      "precision": 0.6666666666666666,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 72
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.3333333333333333,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['allergies', 'respiratory infections']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "allergies",
+        "asthma",
+        "respiratory infections"
+      ],
+      "note_entities": [
+        "asthma",
+        "flu infection",
+        "hypertension"
+      ],
+      "missing_entities": [
+        "allergies",
+        "respiratory infections"
+      ],
+      "hallucinated_entities": [
+        "flu infection",
+        "hypertension"
+      ],
+      "recall": 0.3333333333333333,
+      "precision": 0.3333333333333333,
+      "f1_score": 0.3333333333333333,
+      "sample_id": 73
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "joint pain",
+        "osteoarthritis"
+      ],
+      "note_entities": [
+        "degenerative changes",
+        "joint pain",
+        "osteoarthritis"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 74
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['panic attack']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "anxiety",
+        "depression",
+        "panic attack"
+      ],
+      "note_entities": [
+        "anxiety",
+        "depression"
+      ],
+      "missing_entities": [
+        "panic attack"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.6666666666666666,
+      "precision": 1.0,
+      "f1_score": 0.8,
+      "sample_id": 75
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.7741935483870969,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['hypothyroid']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "anxiety",
+        "autoimmune thyroiditis",
+        "depression",
+        "hypothyroid"
+      ],
+      "note_entities": [
+        "anemia",
+        "anxiety",
+        "autoimmune thyroiditis",
+        "depression",
+        "hypothyroidism"
+      ],
+      "missing_entities": [
+        "hypothyroid"
+      ],
+      "hallucinated_entities": [
+        "anemia"
+      ],
+      "recall": 0.75,
+      "precision": 0.8,
+      "f1_score": 0.7741935483870969,
+      "sample_id": 76
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['ear infection', 'hay fever']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "ear infection",
+        "hay fever"
+      ],
+      "note_entities": [
+        "otitis media",
+        "seasonal allergies"
+      ],
+      "missing_entities": [
+        "ear infection",
+        "hay fever"
+      ],
+      "hallucinated_entities": [
+        "otitis media",
+        "seasonal allergies"
+      ],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 77
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "asthma"
+      ],
+      "note_entities": [
+        "asthma"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 78
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 3 disease(s) from conversation: ['hot flashes', 'low libido', 'vaginal dryness']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "dyslipidemia",
+        "hot flashes",
+        "hypertension",
+        "low libido",
+        "menopause",
+        "vaginal dryness"
+      ],
+      "note_entities": [
+        "dyslipidemia",
+        "hypertension",
+        "menopause"
+      ],
+      "missing_entities": [
+        "hot flashes",
+        "low libido",
+        "vaginal dryness"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 79
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "respiratory allergies"
+      ],
+      "note_entities": [
+        "respiratory allergies"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 80
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.3636363636363636,
+      "explanation": "SOAP note missing 7 disease(s) from conversation: ['cold intolerance', 'depression', 'dry skin', 'fatigue', 'hair loss', 'joint pain', 'muscle weakness']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "cold intolerance",
+        "depression",
+        "dry skin",
+        "fatigue",
+        "hair loss",
+        "hashimoto's thyroiditis",
+        "hypertension",
+        "joint pain",
+        "muscle weakness"
+      ],
+      "note_entities": [
+        "hashimoto's thyroiditis",
+        "hypertension",
+        "hypothyroidism"
+      ],
+      "missing_entities": [
+        "cold intolerance",
+        "depression",
+        "dry skin",
+        "fatigue",
+        "hair loss",
+        "joint pain",
+        "muscle weakness"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.2222222222222222,
+      "precision": 1.0,
+      "f1_score": 0.3636363636363636,
+      "sample_id": 81
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 3 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "anxiety",
+        "asthma",
+        "joint pain"
+      ],
+      "note_entities": [
+        "anxiety",
+        "asthma",
+        "joint pain"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 82
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.7692307692307692,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['anemia']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "anemia",
+        "hypertension",
+        "low energy levels",
+        "obesity",
+        "shortness of breath",
+        "sleep disturbances"
+      ],
+      "note_entities": [
+        "decreased appetite",
+        "dyslipidemia",
+        "hypertension",
+        "low energy levels",
+        "obesity",
+        "shortness of breath",
+        "sleep disturbances"
+      ],
+      "missing_entities": [
+        "anemia"
+      ],
+      "hallucinated_entities": [
+        "decreased appetite",
+        "dyslipidemia"
+      ],
+      "recall": 0.8333333333333334,
+      "precision": 0.7142857142857143,
+      "f1_score": 0.7692307692307692,
+      "sample_id": 83
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "allergies"
+      ],
+      "note_entities": [
+        "seasonal allergies"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 84
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['headaches']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "headaches",
+        "hypertension"
+      ],
+      "note_entities": [
+        "chronic daily headaches",
+        "hypertension"
+      ],
+      "missing_entities": [
+        "headaches"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 85
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['hypertension', 'numbness']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "back pain",
+        "hypertension",
+        "numbness",
+        "osteoarthritis"
+      ],
+      "note_entities": [
+        "back pain",
+        "osteoarthritis"
+      ],
+      "missing_entities": [
+        "hypertension",
+        "numbness"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 86
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.5,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['hypertension', 'osteoarthritis']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "fracture",
+        "hypertension",
+        "osteoarthritis"
+      ],
+      "note_entities": [
+        "non-displaced fracture of the right femur"
+      ],
+      "missing_entities": [
+        "hypertension",
+        "osteoarthritis"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.3333333333333333,
+      "precision": 1.0,
+      "f1_score": 0.5,
+      "sample_id": 87
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['stress']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "anxiety",
+        "depression",
+        "stress"
+      ],
+      "note_entities": [
+        "anxiety",
+        "depression"
+      ],
+      "missing_entities": [
+        "stress"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.6666666666666666,
+      "precision": 1.0,
+      "f1_score": 0.8,
+      "sample_id": 88
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.5,
+      "explanation": "SOAP note missing 4 disease(s) from conversation: ['ear infections', 'ear pain', 'infection', 'inflammation']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "dizziness",
+        "ear infections",
+        "ear pain",
+        "infection",
+        "inflammation",
+        "inner ear issues"
+      ],
+      "note_entities": [
+        "dizziness",
+        "inner ear issue",
+        "left ear pain"
+      ],
+      "missing_entities": [
+        "ear infections",
+        "ear pain",
+        "infection",
+        "inflammation"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.3333333333333333,
+      "precision": 1.0,
+      "f1_score": 0.5,
+      "sample_id": 89
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: [\"graves' disease\"]",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "graves' disease",
+        "hypothyroidism"
+      ],
+      "note_entities": [
+        "hypothyroidism"
+      ],
+      "missing_entities": [
+        "graves' disease"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 90
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 1 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "ear infection"
+      ],
+      "note_entities": [
+        "chronic right ear infections"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 91
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['common cold']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "common cold",
+        "viral upper respiratory infection"
+      ],
+      "note_entities": [
+        "viral upper respiratory infection"
+      ],
+      "missing_entities": [
+        "common cold"
+      ],
+      "hallucinated_entities": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 92
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.2439024390243902,
+      "explanation": "SOAP note missing 10 disease(s) from conversation: ['constipation', 'dark urine', 'heavy menstrual periods', 'hot flashes', 'insomnia', 'night sweats', 'numbness', 'queasiness', 'vaginal bleeding', 'weight gain']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "constipation",
+        "dark urine",
+        "diabetes",
+        "fatigue",
+        "heavy menstrual periods",
+        "hot flashes",
+        "insomnia",
+        "night sweats",
+        "numbness",
+        "queasiness",
+        "vaginal bleeding",
+        "weight gain"
+      ],
+      "note_entities": [
+        "cardiovascular symptoms",
+        "diabetes",
+        "dizziness",
+        "fatigue",
+        "gastrointestinal symptoms",
+        "joint pain",
+        "menstrual changes",
+        "neuropathy",
+        "polydipsia",
+        "polyuria",
+        "skin issues"
+      ],
+      "missing_entities": [
+        "constipation",
+        "dark urine",
+        "heavy menstrual periods",
+        "hot flashes",
+        "insomnia",
+        "night sweats",
+        "numbness",
+        "queasiness",
+        "vaginal bleeding",
+        "weight gain"
+      ],
+      "hallucinated_entities": [
+        "cardiovascular symptoms",
+        "dizziness",
+        "joint pain",
+        "polydipsia",
+        "polyuria",
+        "skin issues"
+      ],
+      "recall": 0.16666666666666666,
+      "precision": 0.45454545454545453,
+      "f1_score": 0.2439024390243902,
+      "sample_id": 93
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.5,
+      "explanation": "SOAP note missing 2 disease(s) from conversation: ['forgetfulness', 'high blood pressure']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "forgetfulness",
+        "headaches",
+        "high blood pressure",
+        "lightheadedness"
+      ],
+      "note_entities": [
+        "cognitive function issues",
+        "headaches",
+        "lightheadedness",
+        "orthostatic hypotension"
+      ],
+      "missing_entities": [
+        "forgetfulness",
+        "high blood pressure"
+      ],
+      "hallucinated_entities": [
+        "cognitive function issues",
+        "orthostatic hypotension"
+      ],
+      "recall": 0.5,
+      "precision": 0.5,
+      "f1_score": 0.5,
+      "sample_id": 94
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 3 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "abdominal pain",
+        "bloating",
+        "gerd"
+      ],
+      "note_entities": [
+        "abdominal pain",
+        "bloating",
+        "gerd"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 95
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 2 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "common cold",
+        "viral infection"
+      ],
+      "note_entities": [
+        "common cold",
+        "viral infection"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 96
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.8,
+      "explanation": "SOAP note contains 1 disease(s) not in conversation: ['chronic lower back pain']",
+      "flag": "potential_hallucination",
+      "transcript_entities": [
+        "compression",
+        "lower back pain",
+        "nerve damage"
+      ],
+      "note_entities": [
+        "chronic lower back pain",
+        "nerve compression",
+        "nerve damage"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [
+        "chronic lower back pain"
+      ],
+      "recall": 1.0,
+      "precision": 0.6666666666666666,
+      "f1_score": 0.8,
+      "sample_id": 97
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 1 disease(s) from conversation: ['eye diseases']",
+      "flag": "missing_diagnosis",
+      "transcript_entities": [
+        "eye diseases"
+      ],
+      "note_entities": [
+        "diabetes",
+        "hypertension",
+        "mild non-proliferative diabetic retinopathy"
+      ],
+      "missing_entities": [
+        "eye diseases"
+      ],
+      "hallucinated_entities": [
+        "diabetes",
+        "hypertension"
+      ],
+      "recall": 0.0,
+      "precision": 0.3333333333333333,
+      "f1_score": 0.0,
+      "sample_id": 98
+    },
+    {
+      "detector": "disease_diagnosis_detector",
+      "score": 1.0,
+      "explanation": "All 3 disease(s) from conversation captured in note",
+      "flag": null,
+      "transcript_entities": [
+        "crohn's disease",
+        "inflammatory bowel disease",
+        "ulcerative colitis"
+      ],
+      "note_entities": [
+        "crohn's disease",
+        "inflammatory bowel disease",
+        "ulcerative colitis"
+      ],
+      "missing_entities": [],
+      "hallucinated_entities": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 99
+    }
+  ]
+}

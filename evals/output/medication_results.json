@@ -1,0 +1,1762 @@
+{
+  "summary": {
+    "total_samples": 100,
+    "avg_recall": 0.6975806451612904,
+    "avg_precision": 0.7069892473118279,
+    "avg_f1_score": 0.6919354838709677,
+    "samples_with_transcript_medications": 62,
+    "total_transcript_medications": 95,
+    "total_missing": 0,
+    "total_hallucinated": 0
+  },
+  "results": [
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "ibuprofen"
+      ],
+      "note_medications": [
+        "ibuprofen 600mg"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 0
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 1
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "antibiotic"
+      ],
+      "note_medications": [
+        "antibiotic"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 2
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "acetaminophen"
+      ],
+      "note_medications": [
+        "acetaminophen"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 3
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "fluoxetine",
+        "sertraline"
+      ],
+      "note_medications": [
+        "fluoxetine",
+        "sertraline"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 4
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 5
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.5,
+      "explanation": "Dosage mismatch for 1 medication(s): ['levothyroxine: 125 mcg (conversation) vs 100 mcg (note)']",
+      "flag": "dosage_mismatch",
+      "transcript_medications": [
+        "levothyroxine 125 mcg"
+      ],
+      "note_medications": [
+        "levothyroxine 100 mcg",
+        "lisinopril 20 mg",
+        "metformin 1000 mg"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [
+        "lisinopril 20 mg",
+        "metformin 1000 mg"
+      ],
+      "dosage_mismatches": [
+        {
+          "medication": "levothyroxine",
+          "conversation_dosage": "125 mcg",
+          "note_dosage": "100 mcg"
+        }
+      ],
+      "recall": 1.0,
+      "precision": 0.3333333333333333,
+      "f1_score": 0.5,
+      "sample_id": 6
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "albuterol inhaler",
+        "fluticasone propionate nasal spray"
+      ],
+      "note_medications": [
+        "albuterol",
+        "fluticasone propionate"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 7
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 8
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 9
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "omeprazole"
+      ],
+      "note_medications": [
+        "omeprazole"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 10
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [
+        "lisinopril",
+        "melatonin",
+        "metformin"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 11
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "antihistamine"
+      ],
+      "note_medications": [
+        "antihistamine"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 12
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "ibuprofen",
+        "omeprazole"
+      ],
+      "note_medications": [
+        "ibuprofen",
+        "omeprazole"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 13
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "ibsolution",
+        "omeprazole"
+      ],
+      "note_medications": [
+        "ibsolution",
+        "omeprazole"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 14
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "levothyroxine"
+      ],
+      "note_medications": [
+        "levothyroxine"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 15
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "claritin",
+        "flonase"
+      ],
+      "note_medications": [
+        "claritin",
+        "flonase"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 16
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 17
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "hydrocortisone cream"
+      ],
+      "note_medications": [
+        "hydrocortisone cream"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 18
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "topical corticosteroid"
+      ],
+      "note_medications": [
+        "topical corticosteroid"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 19
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 1 medication(s) from conversation: ['ibuprofen']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "ibuprofen"
+      ],
+      "note_medications": [
+        "nsaids"
+      ],
+      "missing_medications": [
+        "ibuprofen"
+      ],
+      "hallucinated_medications": [
+        "nsaids"
+      ],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 20
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "augmentin 500mg",
+        "ibuprofen 400mg"
+      ],
+      "note_medications": [
+        "augmentin 500mg",
+        "ibuprofen 400mg"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 21
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "atorvastatin",
+        "metformin"
+      ],
+      "note_medications": [
+        "atorvastatin",
+        "metformin"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 22
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 1 medication(s) from conversation: ['antibiotics']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "antibiotics"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "antibiotics"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 23
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "fluticasone propionate inhaler",
+        "montelukast"
+      ],
+      "note_medications": [
+        "fluticasone propionate inhaler",
+        "montelukast"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 24
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 25
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 2 medication(s) from conversation: ['inhaler', 'thyroid medication']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "inhaler",
+        "thyroid medication"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "inhaler",
+        "thyroid medication"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 26
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 27
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 28
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [
+        "pain medication"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 29
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 1 medication(s) from conversation: ['ibuprofen']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "celecoxib 200mg",
+        "ibuprofen"
+      ],
+      "note_medications": [
+        "celecoxib 200mg"
+      ],
+      "missing_medications": [
+        "ibuprofen"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 30
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note contains 1 medication(s) not in conversation: ['albuterol']",
+      "flag": "potential_hallucination",
+      "transcript_medications": [
+        "prednisone"
+      ],
+      "note_medications": [
+        "albuterol",
+        "prednisone"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [
+        "albuterol"
+      ],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 0.5,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 31
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "buspirone",
+        "sertraline"
+      ],
+      "note_medications": [
+        "buspirone",
+        "sertraline"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 32
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "augmentin"
+      ],
+      "note_medications": [
+        "augmentin 2 tablets twice daily"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 33
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "beta blocker"
+      ],
+      "note_medications": [
+        "beta blocker"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 34
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 1 medication(s) from conversation: ['inhaler']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "inhaler"
+      ],
+      "note_medications": [
+        "salbutamol"
+      ],
+      "missing_medications": [
+        "inhaler"
+      ],
+      "hallucinated_medications": [
+        "salbutamol"
+      ],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 35
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "escitalopram"
+      ],
+      "note_medications": [
+        "escitalopram"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 36
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 37
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "antibiotic"
+      ],
+      "note_medications": [
+        "antibiotics"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 38
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 2 medication(s) from conversation: ['acetaminophen', 'gabapentin']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "acetaminophen",
+        "gabapentin"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "acetaminophen",
+        "gabapentin"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 39
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 40
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 2 medication(s) from conversation: ['albuterol', 'fluticasone']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "albuterol",
+        "fluticasone"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "albuterol",
+        "fluticasone"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 41
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 42
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "ibuprofen"
+      ],
+      "note_medications": [
+        "ibuprofen"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 43
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "omeprazole"
+      ],
+      "note_medications": [
+        "omeprazole"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 44
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 45
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 46
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 1 medication(s) from conversation: ['ibuprofen']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "ibuprofen"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "ibuprofen"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 47
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [
+        "aspirin",
+        "lisinopril",
+        "metformin"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 48
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "acetaminophen"
+      ],
+      "note_medications": [
+        "acetaminophen"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 49
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "nitrofurantoin"
+      ],
+      "note_medications": [
+        "nitrofurantoin"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 50
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.4,
+      "explanation": "SOAP note missing 3 medication(s) from conversation: ['acetaminophen', 'ibuprofen', 'vitamin d supplement']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "acetaminophen",
+        "ibuprofen",
+        "sumatriptan",
+        "vitamin d supplement"
+      ],
+      "note_medications": [
+        "sumatriptan 50mg"
+      ],
+      "missing_medications": [
+        "acetaminophen",
+        "ibuprofen",
+        "vitamin d supplement"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.25,
+      "precision": 1.0,
+      "f1_score": 0.4,
+      "sample_id": 51
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "melatonin"
+      ],
+      "note_medications": [
+        "melatonin"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 52
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 1 medication(s) from conversation: ['muscle relaxant']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "muscle relaxant"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "muscle relaxant"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 53
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 54
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 1 medication(s) from conversation: ['inhalers']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "inhalers"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "inhalers"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 55
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 56
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 2 medication(s) from conversation: ['acetaminophen', 'ibuprofen']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "acetaminophen",
+        "ibuprofen"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "acetaminophen",
+        "ibuprofen"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 57
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 58
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "oral steroids"
+      ],
+      "note_medications": [
+        "oral steroids"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 59
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 60
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 3 medication(s) from conversation: ['antacids', 'anti-diarrheal medication', 'gerd']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "antacids",
+        "anti-diarrheal medication",
+        "gerd"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "antacids",
+        "anti-diarrheal medication",
+        "gerd"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 61
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 62
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 1 medication(s) from conversation: ['metformin']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "metformin"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "metformin"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 63
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 3 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "albuterol inhaler",
+        "lisinopril",
+        "metformin"
+      ],
+      "note_medications": [
+        "albuterol inhaler",
+        "lisinopril",
+        "metformin"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 64
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 65
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 66
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 3 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "acetaminophen 1000mg",
+        "levothyroxine",
+        "lisinopril"
+      ],
+      "note_medications": [
+        "acetaminophen 1000mg",
+        "levothyroxine",
+        "lisinopril"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 67
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "albuterol inhaler"
+      ],
+      "note_medications": [
+        "albuterol inhaler"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 68
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 2 medication(s) from conversation: ['advair diskus', 'lisinopril']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "advair diskus",
+        "lisinopril"
+      ],
+      "note_medications": [
+        "prednisone"
+      ],
+      "missing_medications": [
+        "advair diskus",
+        "lisinopril"
+      ],
+      "hallucinated_medications": [
+        "prednisone"
+      ],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 69
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 70
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 71
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 3 medication(s) from conversation: ['atorvastatin', 'lisinopril', 'metformin']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "atorvastatin",
+        "lisinopril",
+        "metformin"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "atorvastatin",
+        "lisinopril",
+        "metformin"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 72
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [
+        "advair diskus 250/50",
+        "losartan 50 mg"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 73
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 74
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "sertraline"
+      ],
+      "note_medications": [
+        "sertraline 50mg"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 75
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "levothyroxine"
+      ],
+      "note_medications": [
+        "levothyroxine"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 76
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 2 medication(s) from conversation: ['acetaminophen', 'ibuprofen']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "acetaminophen",
+        "ibuprofen"
+      ],
+      "note_medications": [
+        "antibiotics"
+      ],
+      "missing_medications": [
+        "acetaminophen",
+        "ibuprofen"
+      ],
+      "hallucinated_medications": [
+        "antibiotics"
+      ],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 77
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "prednisone"
+      ],
+      "note_medications": [
+        "prednisone"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 78
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "vaginal estrogen cream"
+      ],
+      "note_medications": [
+        "vaginal estrogen cream"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 79
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "claritin",
+        "flonase"
+      ],
+      "note_medications": [
+        "claritin",
+        "flonase"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 80
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 81
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "ibuprofen"
+      ],
+      "note_medications": [
+        "ibuprofen"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 82
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 83
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 2 medication(s) from conversation: ['antihistamine', 'nasal spray']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "antihistamine",
+        "nasal spray"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "antihistamine",
+        "nasal spray"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 84
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 85
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 86
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 87
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "sertraline"
+      ],
+      "note_medications": [
+        "sertraline 100mg"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 88
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 89
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 1 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "levothyroxine"
+      ],
+      "note_medications": [
+        "levothyroxine 100 mcg"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 90
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [
+        "amoxicillin 500 mg"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 91
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.0,
+      "explanation": "SOAP note missing 2 medication(s) from conversation: ['cough syrup', 'decongestants']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "cough syrup",
+        "decongestants"
+      ],
+      "note_medications": [],
+      "missing_medications": [
+        "cough syrup",
+        "decongestants"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1_score": 0.0,
+      "sample_id": 92
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 93
+    },
+    {
+      "detector": "medication_detector",
+      "score": 0.6666666666666666,
+      "explanation": "SOAP note missing 1 medication(s) from conversation: ['metformin']",
+      "flag": "missing_medication",
+      "transcript_medications": [
+        "lisinopril",
+        "metformin"
+      ],
+      "note_medications": [
+        "lisinopril"
+      ],
+      "missing_medications": [
+        "metformin"
+      ],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 0.5,
+      "precision": 1.0,
+      "f1_score": 0.6666666666666666,
+      "sample_id": 94
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "dicyclomine",
+        "omeprazole"
+      ],
+      "note_medications": [
+        "dicyclomine",
+        "omeprazole 20 mg"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 95
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 96
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "All 2 medication(s) from conversation captured in note",
+      "flag": null,
+      "transcript_medications": [
+        "gabapentin",
+        "ibuprofen"
+      ],
+      "note_medications": [
+        "gabapentin",
+        "ibuprofen"
+      ],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "sample_id": 97
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 98
+    },
+    {
+      "detector": "medication_detector",
+      "score": 1.0,
+      "explanation": "No medications mentioned in conversation",
+      "flag": null,
+      "transcript_medications": [],
+      "note_medications": [],
+      "missing_medications": [],
+      "hallucinated_medications": [],
+      "dosage_mismatches": [],
+      "sample_id": 99
+    }
+  ]
+}
